@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "@biomejs/biome": "1.8.3",
+    "@types/bun": "1.1.9",
+    "vitest": "2.0.5"
+  },
+  "module": "src/index.ts",
+  "name": "fnez",
+  "peerDependencies": {
+    "typescript": "5.6.2"
+  },
+  "scripts": {
+    "test:w": "vitest --watch"
+  },
+  "type": "module"
+}
