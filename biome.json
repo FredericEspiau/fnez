@@ -24,7 +24,8 @@
         "noArguments": "off"
       },
       "suspicious": {
-        "noExplicitAny": "off"
+        "noExplicitAny": "off",
+        "noExportsInTest": "off"
       }
     }
   },
